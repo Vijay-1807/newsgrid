@@ -1,0 +1,248 @@
+{
+  "news_date": "2026-12-26",
+  "puzzle_id": "round-4",
+  "grid": [
+    "#T#######",
+    "HARJO###C",
+    "#Y#A#SALE",
+    "#L#Z##R#O",
+    "GOMEZ#T##",
+    "#R#E##E##",
+    "##TRUST##",
+    "###A##A##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "TAYLOR",
+      "clue": "9pm, BBC OneJames ____ is gone.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "HARJO",
+      "clue": "There is a very solid argument for calling Sterlin ____ the most underappreciated showrunner working today.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "JAZEERA",
+      "clue": "Pakistan bans Al ____ from operating in country in move that ‘undermines press freedom’",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+        "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CEO",
+      "clue": "Get involved,” Jensen Huang, Nvidia’s ____, told the World Economic Forum in January.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year the big tech backlash got real",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "SALE",
+      "clue": "Gloucester roar into Prem top four after red mist descends on ____",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ARTETA",
+      "clue": "Mikel ____ aims to entertain but Arsenal need ‘total control’ in defence",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "GOMEZ",
+      "clue": "There was heavy controversy over Egan’s goal, scored when Joe ____ was off the field.",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "TRUST",
+      "clue": "The ____ review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "GOMEZ"
+        },
+        {
+          "word": "3D",
+          "guess": "JAZEERA"
+        },
+        {
+          "word": "8A",
+          "guess": "TRUST"
+        },
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5A",
+          "guess": "SALE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "3D",
+          "guess": "JAZEERA"
+        },
+        {
+          "word": "8A",
+          "guess": "TRUST"
+        },
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "1D",
+          "guess": "TAYLOR"
+        },
+        {
+          "word": "5A",
+          "guess": "SALE"
+        },
+        {
+          "word": "7A",
+          "guess": "JONES"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CEO"
+        },
+        {
+          "word": "3D",
+          "guess": "JAZEERA"
+        },
+        {
+          "word": "8A",
+          "guess": "TRUST"
+        },
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5A",
+          "guess": "SALE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

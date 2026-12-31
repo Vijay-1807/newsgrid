@@ -1,0 +1,248 @@
+{
+  "news_date": "2026-12-24",
+  "puzzle_id": "round-2",
+  "grid": [
+    "####RUKH#",
+    "##EVE###H",
+    "##N#SANTA",
+    "##G#E###L",
+    "FULHAM##E",
+    "##A#R###S",
+    "##N#C####",
+    "##D#HART#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "RUKH",
+      "clue": "Shah ____ Khan mania hits India as ‘king of Bollywood’ returns to screens",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RESEARCH",
+      "clue": "When the Oxford University ____ Archive website went down in 2022, all signs seemed to point to a cyber-attack.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "EVE",
+      "clue": "Christmas ____ TV: Miranda Hart’s games night is such fun",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas Eve TV: Miranda Hart’s games night is such fun",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ENGLAND",
+      "clue": "Tribe’s fearless debut reminded me of Alastair Cook. He must keep his ____ place if fit",
+      "topic": "sports",
+      "source": {
+        "title": "Tribe’s fearless debut reminded me of Alastair Cook. He must keep his England place if fit",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "HALES",
+      "clue": "Moeen Ali and Alex ____ lose appeals over ECB block on Afghanistan T20 league",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "SANTA",
+      "clue": "What is a ____ rally and why does it happen?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "FULHAM",
+      "clue": "Dominic Calvert-Lewin, who scored twice against ____, is in the best form of his career.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "HART",
+      "clue": "Celebrity Parlour Games review – Miranda ____ is back … with half an hour of absolute nonsense",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "HART"
+        },
+        {
+          "word": "5A",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "2D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "2A",
+          "guess": "EVE"
+        },
+        {
+          "word": "1A",
+          "guess": "RUKH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "HART"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "2D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "2A",
+          "guess": "EVE"
+        },
+        {
+          "word": "1A",
+          "guess": "RUKH"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "HART"
+        },
+        {
+          "word": "1D",
+          "guess": "RESEARCH"
+        },
+        {
+          "word": "4A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "2D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "2A",
+          "guess": "EVE"
+        },
+        {
+          "word": "1A",
+          "guess": "RUKH"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

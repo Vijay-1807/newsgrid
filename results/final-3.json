@@ -1,0 +1,248 @@
+{
+  "news_date": "2026-12-30",
+  "puzzle_id": "final-3",
+  "grid": [
+    "O#CELTIC#",
+    "A#A#O####",
+    "T#R#U####",
+    "E#L#G###R",
+    "SMITH#F#U",
+    "##E#N#I#S",
+    "FERNANDES",
+    "####N#E#I",
+    "####E#L#A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "OATES",
+      "clue": "Joyce Carol ____ apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CELTIC",
+      "clue": "Relentless Rangers warmed up for Sunday’s top-of-the-table clash with ____ by sweeping aside 10-man Dundee 3-0 at Ibrox.",
+      "topic": "sports",
+      "source": {
+        "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+        "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CARLIER",
+      "clue": "Her teammate Samuel ____ joined her and wore pins of the LGBTQ+ and bisexual pride flags.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "LOUGHNANE",
+      "clue": "Billy ____ blasts past AP McCoy’s riding record with four-timer at Newcastle",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "RUSSIA",
+      "clue": "Zelenskyy also said ____ had used North ⁠Korea-made ballistic ⁠missiles ​during its attacks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SMITH",
+      "clue": "Gary Anderson’s vintage display sets up blockbuster clash with Ross ____",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "FIDEL",
+      "clue": "The 41-year-old is the grandson of Raúl Castro, the former president and brother of ____ Castro.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "FERNANDES",
+      "clue": "Rashford ‘always plays with joy’, ____ says after vital win for Manchester United",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "FERNANDES"
+        },
+        {
+          "word": "2A",
+          "guess": "CELTIC"
+        },
+        {
+          "word": "3D",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "1D",
+          "guess": "OATES"
+        },
+        {
+          "word": "5A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "FERNANDES"
+        },
+        {
+          "word": "2D",
+          "guess": "CARLIER"
+        },
+        {
+          "word": "1D",
+          "guess": "OATES"
+        },
+        {
+          "word": "5A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "FERNANDES"
+        },
+        {
+          "word": "4D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "1D",
+          "guess": "OATES"
+        },
+        {
+          "word": "3D",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "5A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6D",
+          "guess": "FIDEL"
+        },
+        {
+          "word": "2A",
+          "guess": "SPLITS"
+        },
+        {
+          "word": "2D",
+          "guess": "EARLIER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+cache/
+__pycache__/
+.venv/
+*.log
+scratch*
+check_puzzle.py
+sample_puzzle.json
+.ruff_cache/

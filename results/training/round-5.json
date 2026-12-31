@@ -1,0 +1,248 @@
+{
+  "news_date": "2026-12-27",
+  "puzzle_id": "round-5",
+  "grid": [
+    "#KIT#H###",
+    "##S##E#A#",
+    "#ARSENAL#",
+    "P#A##D#I#",
+    "A#E##E#E#",
+    "L#L##RING",
+    "A####S#S#",
+    "C####O###",
+    "ENGLAND##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "KIT",
+      "clue": "TV tonight: Mirren Mack and ____ Harington star in a fiery, thrilling Dickens adaptation",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ISRAEL",
+      "clue": "According to Kan, ____’s national broadcaster, 51 protesters were taken to hospital.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+        "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "HENDERSON",
+      "clue": "The 16-year-old could not beat Dean ____ in a one-against-one.",
+      "topic": "sports",
+      "source": {
+        "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+        "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "ALIENS",
+      "clue": "Henriksen’s immersion in the role coloured his experience of the UK, where ____ was shot.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lance Henriksen obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ARSENAL",
+      "clue": "On this evidence, ____ supporters will be desperate for reinforcements in January.",
+      "topic": "sports",
+      "source": {
+        "title": "Dowman may solve Arteta’s problems but Carragher’s canteen warning rings true",
+        "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "PALACE",
+      "clue": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal ____ draw",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+        "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "RING",
+      "clue": "MacBook Neo and Oura ____ 5: standout gadgets of 2026, as tested by our consumer tech editor",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ENGLAND",
+      "clue": "Gus Atkinson rescues ____ with bat in second Test before South Africa dig in",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in ",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KIT"
+        },
+        {
+          "word": "3D",
+          "guess": "HENDERSON"
+        },
+        {
+          "word": "7A",
+          "guess": "RING"
+        },
+        {
+          "word": "8A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "5A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "6D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KIT"
+        },
+        {
+          "word": "7A",
+          "guess": "RING"
+        },
+        {
+          "word": "8A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "4D",
+          "guess": "ALIENS"
+        },
+        {
+          "word": "6D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KIT"
+        },
+        {
+          "word": "7A",
+          "guess": "RING"
+        },
+        {
+          "word": "2D",
+          "guess": "ISRAEL"
+        },
+        {
+          "word": "8A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "6D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

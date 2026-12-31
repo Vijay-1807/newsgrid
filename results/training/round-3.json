@@ -1,0 +1,248 @@
+{
+  "news_date": "2026-12-25",
+  "puzzle_id": "round-3",
+  "grid": [
+    "###ITALY#",
+    "####H####",
+    "JLL#U#C#B",
+    "#O##N#U#R",
+    "#N##D#RIO",
+    "#DESERT#N",
+    "#O##R#I#C",
+    "#N####S#O",
+    "########S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "ITALY",
+      "clue": "Could an exit tax end ____’s position as a haven for the super-rich?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+        "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "THUNDER",
+      "clue": "NBA Christmas 2026: Wembanyama pours in 41 as Spurs, Celtics, Sixers, ____ and Nuggets win",
+      "topic": "sports",
+      "source": {
+        "title": "NBA Christmas 2026: Wembanyama pours in 41 as Spurs, Celtics, Sixers, Thunder and Nuggets win",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JLL",
+      "clue": "Real estate services company ____ expects about 1m UK homes to change hands next year, down from its 1.1m estimate for 2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "LONDON",
+      "clue": "Kaifeng-born, ____-based producer Yu Su conjures up a cosmic atmosphere on her second album.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 best experimental albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "CURTIS",
+      "clue": "Love Naturally review – Richard ____’s animal documentary is tawdry and irritating",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BRONCOS",
+      "clue": "The ____ again couldn’t move the ball and settled for Lutz’s fourth field goal.",
+      "topic": "sports",
+      "source": {
+        "title": "NFL Christmas roundup: Allen lifts Bills past Denver as Bears clinch playoff spot and Seahawks top Rams",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "RIO",
+      "clue": "The unmistakable two-note bass line from David Bowie and Queen’s Under Pressure filled the auditorium in downtown ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
+        "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "DESERT",
+      "clue": "Clare Balding will give a new lease of life to ____ Island Discs",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ITALY"
+        },
+        {
+          "word": "2D",
+          "guess": "THUNDER"
+        },
+        {
+          "word": "5D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "8A",
+          "guess": "DESERT"
+        },
+        {
+          "word": "6D",
+          "guess": "BRONCOS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ITALY"
+        },
+        {
+          "word": "2D",
+          "guess": "THUNDER"
+        },
+        {
+          "word": "5D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "8A",
+          "guess": "DESERT"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "6D",
+          "guess": "MIDWIFE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ITALY"
+        },
+        {
+          "word": "2D",
+          "guess": "THUNDER"
+        },
+        {
+          "word": "3A",
+          "guess": "JLL"
+        },
+        {
+          "word": "5D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "8A",
+          "guess": "DESERT"
+        },
+        {
+          "word": "7A",
+          "guess": "RIO"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

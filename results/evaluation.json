@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "training": {
+      "scores": {
+        "in_band": 11,
+        "total": 15,
+        "mean_distance": 0.267
+      },
+      "baseline": {
+        "in_band": 2,
+        "total": 15,
+        "mean_distance": 0.867
+      }
+    },
+    "held_out": {
+      "scores": {
+        "in_band": 8,
+        "total": 9,
+        "mean_distance": 0.111
+      },
+      "baseline": {
+        "in_band": 1,
+        "total": 9,
+        "mean_distance": 0.889
+      }
+    }
+  },
+  "held_out": [
+    {
+      "day": "2026-12-28",
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "baseline": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "mix": {
+        "headline": 4,
+        "sports": 1,
+        "entertainment": 1,
+        "current_affairs": 2
+      },
+      "clue_types": {
+        "1A": "headline",
+        "2D": "current_affairs",
+        "3D": "sports",
+        "4D": "headline",
+        "5D": "current_affairs",
+        "6A": "headline",
+        "7A": "headline",
+        "8A": "entertainment"
+      },
+      "articles": 21,
+      "corpus_sha256": "da2beab1c3ac2cb4bc11638d2ee2d86f8b77d26e99d56c278ffc47cc9de56d82"
+    },
+    {
+      "day": "2026-12-29",
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
+      },
+      "baseline": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
+      },
+      "mix": {
+        "headline": 4,
+        "sports": 1,
+        "entertainment": 1,
+        "current_affairs": 2
+      },
+      "clue_types": {
+        "1D": "headline",
+        "2A": "sports",
+        "3D": "headline",
+        "4A": "current_affairs",
+        "4D": "entertainment",
+        "5A": "headline",
+        "5D": "current_affairs",
+        "6A": "headline"
+      },
+      "articles": 24,
+      "corpus_sha256": "02331f25f81ebdfdefedbd4b14fb67b8a9bf826bc184e7f91ef10d9f8f8d1e5a"
+    },
+    {
+      "day": "2026-12-30",
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "baseline": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "mix": {
+        "headline": 4,
+        "sports": 1,
+        "entertainment": 1,
+        "current_affairs": 2
+      },
+      "clue_types": {
+        "1D": "headline",
+        "2A": "sports",
+        "2D": "entertainment",
+        "3D": "headline",
+        "4D": "current_affairs",
+        "5A": "headline",
+        "6D": "current_affairs",
+        "7A": "headline"
+      },
+      "articles": 23,
+      "corpus_sha256": "b3a217dec2346e2b591e43836d9b8a875001f106b8f76ee7a2d22a35972e8ec5"
+    }
+  ]
+}

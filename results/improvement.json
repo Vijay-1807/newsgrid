@@ -1,0 +1,422 @@
+[
+  {
+    "day": "2026-12-23",
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "baseline": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "clue_types": {
+      "1D": "entertainment",
+      "2D": "entertainment",
+      "3D": "sports",
+      "4A": "sports",
+      "5D": "current_affairs",
+      "6A": "current_affairs",
+      "6D": "headline",
+      "7A": "headline"
+    },
+    "articles": 24,
+    "corpus_sha256": "ae5d46f49c01a71b395277d3fe6cd85b7e03ecf22020fd9813997dfed1b6de3a",
+    "round": 1,
+    "before": {
+      "sports": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "entertainment": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "current_affairs": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "after": {
+      "sports": [
+        0.75,
+        0.75,
+        0.3333,
+        0.25
+      ],
+      "entertainment": [
+        0.75,
+        0.25,
+        0.75,
+        0.5
+      ],
+      "current_affairs": [
+        0.75,
+        0.25,
+        0.25,
+        0.75
+      ]
+    },
+    "next_mix": {
+      "headline": 6,
+      "sports": 1,
+      "entertainment": 0,
+      "current_affairs": 1
+    },
+    "change": {
+      "headline": 4,
+      "sports": -1,
+      "entertainment": -2,
+      "current_affairs": -1
+    }
+  },
+  {
+    "day": "2026-12-24",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "baseline": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "mix": {
+      "headline": 6,
+      "sports": 1,
+      "entertainment": 0,
+      "current_affairs": 1
+    },
+    "clue_types": {
+      "1A": "headline",
+      "1D": "current_affairs",
+      "2A": "headline",
+      "2D": "headline",
+      "3D": "headline",
+      "4A": "headline",
+      "5A": "sports",
+      "6A": "headline"
+    },
+    "articles": 40,
+    "corpus_sha256": "9b8f92b367b13e661566e97849e94e67f9e564406225288e3cb6e316b60df960",
+    "round": 2,
+    "before": {
+      "sports": [
+        0.75,
+        0.75,
+        0.3333,
+        0.25
+      ],
+      "entertainment": [
+        0.75,
+        0.25,
+        0.75,
+        0.5
+      ],
+      "current_affairs": [
+        0.75,
+        0.25,
+        0.25,
+        0.75
+      ]
+    },
+    "after": {
+      "sports": [
+        0.9,
+        0.8,
+        0.3333,
+        0.2
+      ],
+      "entertainment": [
+        0.9,
+        0.2,
+        0.75,
+        0.4
+      ],
+      "current_affairs": [
+        0.9,
+        0.2,
+        0.25,
+        0.8
+      ]
+    },
+    "next_mix": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "change": {
+      "headline": -2,
+      "sports": 0,
+      "entertainment": 1,
+      "current_affairs": 1
+    }
+  },
+  {
+    "day": "2026-12-25",
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "baseline": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "mix": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "clue_types": {
+      "1A": "headline",
+      "2D": "headline",
+      "3A": "current_affairs",
+      "4D": "entertainment",
+      "5D": "headline",
+      "6D": "sports",
+      "7A": "current_affairs",
+      "8A": "headline"
+    },
+    "articles": 28,
+    "corpus_sha256": "769160a52ea603000432ba3869f9a9e93e34938effd428620a82fd949f379952",
+    "round": 3,
+    "before": {
+      "sports": [
+        0.9,
+        0.8,
+        0.3333,
+        0.2
+      ],
+      "entertainment": [
+        0.9,
+        0.2,
+        0.75,
+        0.4
+      ],
+      "current_affairs": [
+        0.9,
+        0.2,
+        0.25,
+        0.8
+      ]
+    },
+    "after": {
+      "sports": [
+        0.9286,
+        0.8333,
+        0.25,
+        0.1429
+      ],
+      "entertainment": [
+        0.9286,
+        0.1667,
+        0.8,
+        0.2857
+      ],
+      "current_affairs": [
+        0.9286,
+        0.1667,
+        0.2,
+        0.8571
+      ]
+    },
+    "next_mix": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 2,
+      "current_affairs": 1
+    },
+    "change": {
+      "headline": 0,
+      "sports": 0,
+      "entertainment": 1,
+      "current_affairs": -1
+    }
+  },
+  {
+    "day": "2026-12-26",
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "baseline": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "mix": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 2,
+      "current_affairs": 1
+    },
+    "clue_types": {
+      "1D": "entertainment",
+      "2A": "entertainment",
+      "3D": "headline",
+      "4D": "current_affairs",
+      "5A": "headline",
+      "6D": "headline",
+      "7A": "sports",
+      "8A": "headline"
+    },
+    "articles": 32,
+    "corpus_sha256": "cd5d46ad93e81438487613ac63ed689c86bba6023cb0e788f0e592e98d07a258",
+    "round": 4,
+    "before": {
+      "sports": [
+        0.9286,
+        0.8333,
+        0.25,
+        0.1429
+      ],
+      "entertainment": [
+        0.9286,
+        0.1667,
+        0.8,
+        0.2857
+      ],
+      "current_affairs": [
+        0.9286,
+        0.1667,
+        0.2,
+        0.8571
+      ]
+    },
+    "after": {
+      "sports": [
+        0.9444,
+        0.8571,
+        0.1667,
+        0.125
+      ],
+      "entertainment": [
+        0.9444,
+        0.1429,
+        0.8571,
+        0.25
+      ],
+      "current_affairs": [
+        0.9444,
+        0.1429,
+        0.1429,
+        0.875
+      ]
+    },
+    "next_mix": {
+      "headline": 4,
+      "sports": 2,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "change": {
+      "headline": 0,
+      "sports": 1,
+      "entertainment": -1,
+      "current_affairs": 0
+    }
+  },
+  {
+    "day": "2026-12-27",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "baseline": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "mix": {
+      "headline": 4,
+      "sports": 2,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "clue_types": {
+      "1A": "headline",
+      "2D": "current_affairs",
+      "3D": "sports",
+      "4D": "entertainment",
+      "5A": "sports",
+      "6D": "headline",
+      "7A": "headline",
+      "8A": "headline"
+    },
+    "articles": 37,
+    "corpus_sha256": "05de8fa3a01199342f1a7db4acfd4e856759a215fe3a2a7f298201e071501c2c",
+    "round": 5,
+    "before": {
+      "sports": [
+        0.9444,
+        0.8571,
+        0.1667,
+        0.125
+      ],
+      "entertainment": [
+        0.9444,
+        0.1429,
+        0.8571,
+        0.25
+      ],
+      "current_affairs": [
+        0.9444,
+        0.1429,
+        0.1429,
+        0.875
+      ]
+    },
+    "after": {
+      "sports": [
+        0.9545,
+        0.8889,
+        0.1429,
+        0.1111
+      ],
+      "entertainment": [
+        0.9545,
+        0.1111,
+        0.875,
+        0.2222
+      ],
+      "current_affairs": [
+        0.9545,
+        0.1111,
+        0.125,
+        0.8889
+      ]
+    },
+    "next_mix": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "change": {
+      "headline": 0,
+      "sports": -1,
+      "entertainment": 0,
+      "current_affairs": 1
+    }
+  }
+]

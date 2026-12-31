@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newsgrid · Daily crosswords</title>
+<style>
+*{box-sizing:border-box}body{background:#faf8f1;color:#142f30;font:16px/1.45 system-ui;margin:auto;padding:3vw;max-width:1120px}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{border-bottom:3px solid;padding-bottom:16px}
+h1{font: bold clamp(42px,6vw,78px)/1 Georgia;margin:0;letter-spacing:-3px}h1 i{color:#bb442a}
+small,strong,select{font:bold 13px monospace;letter-spacing:1px;text-transform:uppercase}
+main{display:grid;grid-template-columns:1fr 1fr;gap:4vw;margin-top:24px}aside{align-self:start;position:sticky;top:12px}
+#board{display:grid;grid-template-columns:repeat(9,1fr);background:#142f30;border:2px solid #142f30;gap:2px;margin-bottom:16px}
+label{aspect-ratio:1;position:relative;min-width:0}input{width:100%;height:100%;border:none;text-align:center;padding:6px 0 0;font:bold min(3vw,31px) Georgia;color:inherit;position:absolute;background:white;outline:none}
+b{position:absolute;left:5%;top:1%;font: bold min(1.2vw,12px) system-ui;pointer-events:none}
+.on input{background:#cde5de}input:focus{background:#ffcd71}input.bad{color:#bc3016;background:#ffe2d8}
+button,select{color:inherit;cursor:pointer;background:transparent;padding:10px 13px;border:1px solid;border-radius:4px}
+button{font:inherit}button:hover,select:hover{background:#e0eae5}
+#clues button{display:flex;text-align:left;gap:14px;border:none;border-top:1px solid #bbc6bf;border-radius:0;width:100%;padding:13px 8px}
+#clues .active{background:#cde5de}strong{padding-top:4px;color:#ad3521}
+footer{border-top:1px solid;margin-top:20px;padding-top:16px}#status{min-height:24px}summary{cursor:pointer}a{color:inherit}
+@media(max-width:730px){main{display:block}aside{position:static}input{font-size:6vw}b{font-size:2.4vw}#clues{margin-top:10px}}
+</style>
+<header><div><small>Daily edition &nbsp; / &nbsp; 8 clues</small><h1>News<i>grid</i></h1></div><select aria-label="Puzzle date" id="dates"></select></header>
+<main><aside><div id="board"></div><nav><button id="check">Check</button><button id="clear">Clear</button><button id="reveal">Reveal word</button></nav><p id="status" aria-live="polite"></p></aside>
+<section><small>Complete the missing words</small><p id="clues"></p></section></main>
+<footer><details><summary>Agent scores and sources · spoilers</summary><div id="report"></div></details><small>Bontha Vijay</small></footer>
+<script>
+const editions = /*DATA*/[];
+const $=id=>document.getElementById(id);
+let game, current, boxes;
+const cells=w=>Array.from(w.answer,(_,i)=>9*(w.row-1)+w.col-1+i*(w.direction==='down'?9:1));
+function selectWord(w,focus=true){
+ current=w;
+ document.querySelectorAll('label').forEach((el,i)=>el.classList.toggle('on',cells(w).includes(i)));
+ Array.from($('clues').children).forEach((el,i)=>el.classList.toggle('active',game.words[i]===w));
+ if(focus)boxes[cells(w)[0]].focus();
+}
+function openPuzzle(n){
+ game=editions[n];boxes={};current=game.words[0];
+ for(const id of ['board','clues','report','status'])$(id).replaceChildren();
+ document.querySelector('details').open=false;
+ game.grid.join('').split('').forEach((ch,i)=>{
+  const label=document.createElement('label');$('board').append(label);
+  if(ch==='#')return;
+  const box=boxes[i]=document.createElement('input');box.maxLength=1;box.autocomplete='off';
+  const list=game.words.filter(w=>cells(w).includes(i));
+  box.setAttribute('aria-label','Cell '+(i+1)+' '+list.map(w=>w.id).join(' '));
+  const num=document.createElement('b');num.textContent=list.find(w=>cells(w)[0]===i)?.id.slice(0,-1)||'';
+  label.append(box,num);
+  box.onfocus=()=>{if(!list.includes(current))selectWord(list[0],false);box.select()};
+  box.onclick=()=>box.select();
+  function move(delta){const path=cells(current);boxes[path[path.indexOf(i)+delta]]?.focus()}
+  box.oninput=()=>{box.value=box.value.toUpperCase().replace(/[^A-Z]/g,'');box.className='';$('status').textContent='';if(box.value)move(1)};
+  box.onkeydown=e=>{
+   if(e.key==='Backspace'&&!box.value){e.preventDefault();move(-1)}
+   if(e.key==='Enter'&&list.length===2)selectWord(list.find(w=>w!==current),false);
+   const delta={ArrowRight:1,ArrowLeft:-1,ArrowDown:9,ArrowUp:-9}[e.key];
+   if(delta&&(Math.abs(delta)===9||Math.floor(i/9)===Math.floor((i+delta)/9))){e.preventDefault();boxes[i+delta]?.focus()}
+  }
+ });
+ game.words.forEach(w=>{
+  const btn=document.createElement('button'),tag=document.createElement('strong');tag.textContent=w.id;
+  btn.append(tag,w.clue+' ('+w.answer.length+')');btn.onclick=()=>selectWord(w);$('clues').append(btn);
+ });
+ for(const p of game.plays){const line=document.createElement('p');line.textContent=p.persona.replaceAll('_',' ')+' · '+p.words_solved+'/8';$('report').append(line)}
+ game.words.forEach(w=>{const a=document.createElement('a');a.textContent=w.id+' · '+w.source.title;a.href=w.source.url;a.target='_blank';a.rel='noopener';$('report').append(a,document.createElement('br'))});
+ selectWord(current,false)
+}
+$('check').onclick=()=>{
+ for(const [i,b] of Object.entries(boxes))b.classList.toggle('bad',!!b.value&&b.value!==game.grid.join('')[i]);
+ const count=game.words.filter(w=>cells(w).map(i=>boxes[i].value).join('')===w.answer).length;
+ $('status').textContent=count===8?'All eight solved!':count+' of 8 solved. Incorrect letters appear in red.'
+};
+$('clear').onclick=()=>openPuzzle($('dates').value);
+$('reveal').onclick=()=>{cells(current).forEach((i,j)=>{boxes[i].value=current.answer[j];boxes[i].className=''});$('check').click()};
+editions.forEach((p,i)=>$('dates').add(new Option(p.news_date,i)));$('dates').onchange=e=>openPuzzle(e.target.value);openPuzzle(0)
+</script></html>
