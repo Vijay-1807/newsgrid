@@ -1,6 +1,8 @@
 """Run five online updates and evaluate a frozen policy on three later days."""
 
 import argparse
+import random
+import re
 import hashlib
 import json
 import subprocess
@@ -64,6 +66,48 @@ def metrics(rows, field):
     }
 
 
+def explain(puzzle, actual, following):
+    """Explain the decision with evidence from this round only."""
+    outcome = []
+    for reader in puzzle["plays"]:
+        who = reader["persona"].replace("_fan", "").replace("_", " ")
+        n = reader["words_solved"]
+        outcome.append(f"{who} {n}/8")
+    count = following["headline"]
+    change = count - actual["headline"]
+    headline = (
+        f"{'Raise' if change > 0 else 'Lower'} headline clues from {actual['headline']} to {count}"
+        if change
+        else f"Keep {count} headline clues"
+    )
+    details = ", ".join(f"{following[k]} in {k.replace('_', ' ')}" for k in KINDS[1:])
+    return f"Scores were {', '.join(outcome)}. {headline}. Use the remaining clues for article details ({details})."
+
+
+def hint_options(game, articles):
+    """Optional help for people only. Never called by either agent."""
+    rng = random.Random(game["news_date"])
+    names = sorted(
+        set(
+            w.upper()
+            for a in articles
+            for w in re.findall(r"\b[A-Z][a-zA-Z]{2,8}\b", a["title"] + " " + a["body"])
+        )
+    )
+    solutions = {w["answer"] for w in game["words"]}
+    hints = {}
+    for w in game["words"]:
+        ans = w["answer"]
+        choices = [
+            n
+            for n in names
+            if len(n) == len(ans) and n not in solutions and n not in w["clue"].upper()
+        ]
+        others = rng.sample(choices, min(3, len(choices)))
+        hints[w["id"]] = sorted(others + [ans])
+    return hints
+
+
 def run(end, out, train_only=False):
     days = [(end - timedelta(days=i)).isoformat() for i in reversed(range(8))]
     if train_only:
@@ -71,6 +115,7 @@ def run(end, out, train_only=False):
     fetch(days)
     training = out / "training"
     training.mkdir(parents=True, exist_ok=True)
+    (out / "control").mkdir(exist_ok=True)
     policy, history, evaluation = Policy(), [], []
     for i, day in enumerate(days):
         raw = (CACHE / (day + ".json")).read_bytes()
@@ -89,6 +134,7 @@ def run(end, out, train_only=False):
             policy.observe(puzzle, kinds)
         # The control is evaluated after the decision and never enters observe().
         baseline, _ = simulate(day, articles, Policy(), name)
+        save(out / "control" / ("initial-" + name + ".json"), baseline)
         actual = {k: list(kinds.values()).count(k) for k in KINDS}
         row = {
             "day": day,
@@ -103,6 +149,24 @@ def run(end, out, train_only=False):
             following = dict(zip(KINDS, policy.plans()[0]))
             row.update(
                 round=i + 1,
+                decision=explain(puzzle, actual, following),
+                evidence={
+                    k: {
+                        p["persona"]: {
+                            "correct": sum(
+                                a["guess"] == w["answer"]
+                                for a in p["attempts"]
+                                for w in puzzle["words"]
+                                if a["word"] == w["id"] and kinds[w["id"]] == k
+                            ),
+                            "attempted": sum(
+                                kinds[a["word"]] == k for a in p["attempts"]
+                            ),
+                        }
+                        for p in puzzle["plays"]
+                    }
+                    for k in KINDS
+                },
                 before=before,
                 after=policy.rates(),
                 next_mix=following,
@@ -132,6 +196,15 @@ def run(end, out, train_only=False):
         games = [
             json.loads((out / f"final-{i}.json").read_bytes()) for i in range(1, 4)
         ]
+        for game in games:
+            articles = json.loads((CACHE / (game["news_date"] + ".json")).read_bytes())
+            game["options"] = hint_options(game, articles)
+        template = template.replace(
+            "/*ROUNDS*/[]",
+            json.dumps(
+                [{k: r[k] for k in ("mix", "scores", "decision")} for r in history]
+            ),
+        )
         data = json.dumps(games).replace("<", r"\u003c")
         (out / "play.html").write_text(
             template.replace("/*DATA*/[]", data), encoding="utf8"

@@ -1,55 +1,55 @@
 {
   "sports": {
     "headline": [
-      21,
+      22,
       1
     ],
     "sports": [
-      8,
+      7,
       1
     ],
     "entertainment": [
       1,
-      6
+      7
     ],
     "current_affairs": [
       1,
-      8
+      7
     ]
   },
   "entertainment": {
     "headline": [
-      21,
+      22,
       1
     ],
     "sports": [
       1,
-      8
+      7
     ],
     "entertainment": [
-      7,
+      8,
       1
     ],
     "current_affairs": [
-      2,
+      1,
       7
     ]
   },
   "current_affairs": {
     "headline": [
-      21,
+      22,
       1
     ],
     "sports": [
       1,
-      8
+      7
     ],
     "entertainment": [
       1,
-      7
+      8
     ],
     "current_affairs": [
-      8,
+      7,
       1
     ]
   }

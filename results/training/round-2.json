@@ -2,24 +2,38 @@
   "news_date": "2026-12-24",
   "puzzle_id": "round-2",
   "grid": [
-    "####RUKH#",
-    "##EVE###H",
-    "##N#SANTA",
-    "##G#E###L",
-    "FULHAM##E",
-    "##A#R###S",
-    "##N#C####",
-    "##D#HART#",
-    "#########"
+    "###I#####",
+    "#K#MOYES#",
+    "#H#P####J",
+    "HALES###O",
+    "#N#R#N##H",
+    "###I#OPEN",
+    "##PAUL###",
+    "###L#A###",
+    "#####N###"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 5,
-      "answer": "RUKH",
-      "clue": "Shah ____ Khan mania hits India as ‘king of Bollywood’ returns to screens",
+      "col": 4,
+      "answer": "IMPERIAL",
+      "clue": "Tobacco group ____ Brands ‘minded to recommend’ fifth takeover offer from rivals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+        "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "KHAN",
+      "clue": "Shah Rukh ____ mania hits India as ‘king of Bollywood’ returns to screens",
       "topic": "entertainment",
       "source": {
         "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
@@ -28,52 +42,38 @@
       }
     },
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "RESEARCH",
-      "clue": "When the Oxford University ____ Archive website went down in 2022, all signs seemed to point to a cyber-attack.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-        "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "2A",
+      "id": "3A",
       "direction": "across",
       "row": 2,
-      "col": 3,
-      "answer": "EVE",
-      "clue": "Christmas ____ TV: Miranda Hart’s games night is such fun",
-      "topic": "entertainment",
-      "source": {
-        "title": "Christmas Eve TV: Miranda Hart’s games night is such fun",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 3,
-      "answer": "ENGLAND",
-      "clue": "Tribe’s fearless debut reminded me of Alastair Cook. He must keep his ____ place if fit",
+      "col": 4,
+      "answer": "MOYES",
+      "clue": "David ____ grapples with dysfunctional club as dark clouds gather at Everton",
       "topic": "sports",
       "source": {
-        "title": "Tribe’s fearless debut reminded me of Alastair Cook. He must keep his England place if fit",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "3D",
+      "id": "4D",
       "direction": "down",
-      "row": 2,
+      "row": 3,
       "col": 9,
+      "answer": "JOHN",
+      "clue": "Jarrolds traces its history back to 1770, when ____ Jarrold opened a grocers and drapers in Woodbridge, Suffolk.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
       "answer": "HALES",
       "clue": "Moeen Ali and Alex ____ lose appeals over ECB block on Afghanistan T20 league",
       "topic": "sports",
@@ -84,44 +84,44 @@
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "SANTA",
-      "clue": "What is a ____ rally and why does it happen?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "What is a Santa rally and why does it happen?",
-        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
+      "id": "6D",
+      "direction": "down",
       "row": 5,
-      "col": 1,
-      "answer": "FULHAM",
-      "clue": "Dominic Calvert-Lewin, who scored twice against ____, is in the best form of his career.",
-      "topic": "sports",
-      "source": {
-        "title": "Premier League: 10 things to look out for this weekend",
-        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 8,
-      "col": 5,
-      "answer": "HART",
-      "clue": "Celebrity Parlour Games review – Miranda ____ is back … with half an hour of absolute nonsense",
+      "col": 6,
+      "answer": "NOLAN",
+      "clue": "Christopher ____’s Odyssey is such a work.",
       "topic": "entertainment",
       "source": {
-        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "OPEN",
+      "clue": "Jack Draper to miss Australian ____ as he continues recovery from arm injury",
+      "topic": "sports",
+      "source": {
+        "title": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "PAUL",
+      "clue": "Jake ____’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
         "published_date": "2026-12-24"
       }
     }
@@ -131,74 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "HART"
-        },
-        {
           "word": "5A",
-          "guess": "FULHAM"
-        },
-        {
-          "word": "3D",
           "guess": "HALES"
         },
         {
-          "word": "4A",
-          "guess": "SANTA"
+          "word": "7A",
+          "guess": "OPEN"
         },
         {
           "word": "2D",
-          "guess": "ENGLAND"
-        },
-        {
-          "word": "2A",
-          "guess": "EVE"
-        },
-        {
-          "word": "1A",
-          "guess": "RUKH"
+          "guess": "KHAN"
         },
         {
           "word": "1D",
-          "guess": ""
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 7
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "6A",
-          "guess": "HART"
+          "guess": "IMPERIAL"
         },
         {
-          "word": "3D",
-          "guess": "HALES"
+          "word": "3A",
+          "guess": "MOYES"
         },
         {
-          "word": "4A",
-          "guess": "SANTA"
+          "word": "8A",
+          "guess": "PAUL"
         },
         {
-          "word": "2D",
-          "guess": "ENGLAND"
-        },
-        {
-          "word": "2A",
-          "guess": "EVE"
-        },
-        {
-          "word": "1A",
-          "guess": "RUKH"
-        },
-        {
-          "word": "5A",
+          "word": "6D",
           "guess": ""
         },
         {
-          "word": "1D",
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -206,38 +167,77 @@
       "words_solved": 6
     },
     {
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "HART"
-        },
-        {
-          "word": "1D",
-          "guess": "RESEARCH"
-        },
-        {
-          "word": "4A",
-          "guess": "SANTA"
-        },
-        {
-          "word": "3D",
+          "word": "5A",
           "guess": "HALES"
         },
         {
+          "word": "7A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "1D",
+          "guess": "IMPERIAL"
+        },
+        {
           "word": "2D",
-          "guess": "ENGLAND"
+          "guess": "KHAN"
         },
         {
-          "word": "2A",
-          "guess": "EVE"
+          "word": "3A",
+          "guess": "MOYES"
         },
         {
-          "word": "1A",
-          "guess": "RUKH"
+          "word": "8A",
+          "guess": "PAUL"
         },
+        {
+          "word": "6D",
+          "guess": "NOLAN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
         {
           "word": "5A",
+          "guess": "HALES"
+        },
+        {
+          "word": "7A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "4D",
+          "guess": "JOHN"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "1D",
+          "guess": "IMPERIAL"
+        },
+        {
+          "word": "3A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "8A",
+          "guess": "PAUL"
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],

@@ -2,22 +2,64 @@
   "news_date": "2026-12-28",
   "puzzle_id": "final-1",
   "grid": [
-    "#########",
-    "#VEEN#C##",
-    "####O#R##",
-    "O#F#V#A##",
-    "CLOSE#V##",
-    "E#R#M#E##",
-    "A#CUBAN##",
-    "N#E#E####",
-    "####ROSS#"
+    "#####REAL",
+    "###F###P#",
+    "##VEEN#E#",
+    "###F###R#",
+    "#P#F#N#I#",
+    "#AMERICA#",
+    "#T#R#C###",
+    "#E###O###",
+    "#R##CLOSE"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "REAL",
+      "clue": "The Spanish striker Gonzalo García has scored once in 16 league games since joining from ____ Madrid for £34m.",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "APERIA",
+      "clue": "____ has previously been charged in Singapore with acquiring servers through fraud.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
       "row": 2,
-      "col": 2,
+      "col": 4,
+      "answer": "FEFFER",
+      "clue": "Tomer ____, the chief executive of Bayer UK, welcomed the tax rule change.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
       "answer": "VEEN",
       "clue": "Gurney fights back to stun second seed Van ____ while Humphries sails through",
       "topic": "sports",
@@ -28,54 +70,40 @@
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 5,
-      "answer": "NOVEMBER",
-      "clue": "Its price fell for nine consecutive weeks in October and ____.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Was 2026 the year that bitcoin ran out of hype?",
-        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 7,
-      "answer": "CRAVEN",
-      "clue": "Arbeloa was barracked by the ____ ­Cottage crowd after the Brighton game.",
-      "topic": "sports",
-      "source": {
-        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "OCEAN",
-      "clue": "Frank ____’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
-      "topic": "entertainment",
-      "source": {
-        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
-        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
       "id": "5D",
       "direction": "down",
-      "row": 4,
-      "col": 3,
-      "answer": "FORCE",
-      "clue": "“____ cannot replace law, nor can weapons prevail over peace,” Sheinbaum added on X.",
+      "row": 5,
+      "col": 2,
+      "answer": "PATER",
+      "clue": "Teenager ____ steers Northampton past Harlequins in Twickenham thriller",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "NICOL",
+      "clue": "In 1971 Townsend married the British actor ____ Williamson.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jill Townsend obituary",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/jill-townsend-obituary",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "AMERICA",
+      "clue": "Brazil leads leftwing Latin ____ in denouncing Trump’s Cuba attack",
       "topic": "current_affairs",
       "source": {
         "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
@@ -84,44 +112,16 @@
       }
     },
     {
-      "id": "6A",
+      "id": "8A",
       "direction": "across",
-      "row": 5,
-      "col": 1,
+      "row": 9,
+      "col": 5,
       "answer": "CLOSE",
       "clue": "Dolphins: My ____ Encounters review – a beautiful love letter to the underwater world",
       "topic": "entertainment",
       "source": {
         "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world",
         "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 3,
-      "answer": "CUBAN",
-      "clue": "Flashbacks to 1962: Havana raid stirs memories of ____ missile crisis",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
-        "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 5,
-      "answer": "ROSS",
-      "clue": "Elizabeth marries Francis and, after his death, weds George Warleggan (Ralph Bates), ____’s scowling arch enemy.",
-      "topic": "entertainment",
-      "source": {
-        "title": "Jill Townsend obituary",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/jill-townsend-obituary",
         "published_date": "2026-12-28"
       }
     }
@@ -131,31 +131,31 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "CRAVEN"
+          "word": "7A",
+          "guess": "AMERICA"
         },
         {
-          "word": "1A",
+          "word": "4A",
           "guess": "VEEN"
         },
         {
-          "word": "7A",
-          "guess": "CUBAN"
-        },
-        {
-          "word": "6A",
-          "guess": "CLOSE"
-        },
-        {
-          "word": "4D",
-          "guess": "OCEAN"
+          "word": "1A",
+          "guess": "REAL"
         },
         {
           "word": "8A",
-          "guess": ""
+          "guess": "CLOSE"
         },
         {
           "word": "5D",
+          "guess": "PATER"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
@@ -170,28 +170,24 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
+          "word": "4A",
           "guess": "VEEN"
         },
         {
-          "word": "8A",
-          "guess": "ROSS"
-        },
-        {
           "word": "7A",
-          "guess": "CUBAN"
-        },
-        {
-          "word": "6A",
-          "guess": "CLOSE"
-        },
-        {
-          "word": "4D",
-          "guess": "OCEAN"
+          "guess": "AMERICA"
         },
         {
           "word": "5D",
-          "guess": ""
+          "guess": "PATER"
+        },
+        {
+          "word": "8A",
+          "guess": "CLOSE"
+        },
+        {
+          "word": "6D",
+          "guess": "NICOL"
         },
         {
           "word": "3D",
@@ -199,6 +195,10 @@
         },
         {
           "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
+          "word": "4A",
           "guess": "VEEN"
         },
         {
           "word": "7A",
-          "guess": "CUBAN"
-        },
-        {
-          "word": "2D",
-          "guess": "NOVEMBER"
-        },
-        {
-          "word": "6A",
-          "guess": "CLOSE"
-        },
-        {
-          "word": "4D",
-          "guess": "OCEAN"
-        },
-        {
-          "word": "5D",
-          "guess": "FORCE"
+          "guess": "AMERICA"
         },
         {
           "word": "8A",
-          "guess": ""
+          "guess": "CLOSE"
+        },
+        {
+          "word": "5D",
+          "guess": "PATER"
         },
         {
           "word": "3D",
+          "guess": "FEFFER"
+        },
+        {
+          "word": "2D",
+          "guess": "APERIA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
           "guess": ""
         }
       ],

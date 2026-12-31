@@ -1,0 +1,244 @@
+{
+  "news_date": "2026-12-26",
+  "puzzle_id": "round-4",
+  "grid": [
+    "#L####J#G",
+    "#ARTETA#R",
+    "#K####M#E",
+    "#E##CHINA",
+    "######E#T",
+    "####D#S#E",
+    "###SIMONS",
+    "####O#N#T",
+    "WIZARD###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "LAKE",
+      "clue": "Chadian soldiers are frequently targeted by Boko Haram in the ____ Chad region.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "JAMIESON",
+      "clue": "Kyle ____ produced the key breakthrough in dismissing Travis Head (48) after lunch.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia stumble before rain halts New Zealand momentum in Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/australia-new-zealand-third-test-boxing-day-one-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GREATEST",
+      "clue": "The critical consensus handed out to The ____ Showman is weird, because it’s an all-bases crowdpleaser.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "ARTETA",
+      "clue": "Mikel ____ aims to entertain but Arsenal need ‘total control’ in defence",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "CHINA",
+      "clue": "Which country hopes boosting childcare will address looming demographic crisis?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China hopes boosting childcare will address looming demographic crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "DIOR",
+      "clue": "Costume design is by Jonathan Anderson, who, as creative director of ____, is a powerful arbiter of taste.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SIMONS",
+      "clue": "Eric ____, England’s bowling coach, later played down fears over the captain’s fitness.",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "WIZARD",
+      "clue": "The ____ of OzNow; HBO Max; available to rent/download There’s no place like home.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "2D",
+          "guess": "JAMIESON"
+        },
+        {
+          "word": "7A",
+          "guess": "SIMONS"
+        },
+        {
+          "word": "5A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "6D",
+          "guess": "FIRM"
+        },
+        {
+          "word": "8A",
+          "guess": "COURSE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GREATEST"
+        },
+        {
+          "word": "5A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "4A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "8A",
+          "guess": "WIZARD"
+        },
+        {
+          "word": "7A",
+          "guess": "STAKES"
+        },
+        {
+          "word": "6D",
+          "guess": "YEAR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DIOR"
+        },
+        {
+          "word": "4A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKE"
+        },
+        {
+          "word": "5A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "8A",
+          "guess": "FUTURE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

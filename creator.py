@@ -5,6 +5,7 @@ import random
 import re
 from collections import Counter
 from dataclasses import dataclass
+from clues import phrase, sentences
 
 TOPICS = ("sports", "entertainment", "current_affairs")
 KINDS = ("headline",) + TOPICS
@@ -37,52 +38,101 @@ def extract(articles):
     pool = {k: [] for k in KINDS}
     for i, a in enumerate(articles):
         title = a["title"].split(" | ")[0]
-        lines = [title] + re.split(r"(?<=[.!?])\s+|\n", a["body"])[:14]
-        for j, line in enumerate(lines):
-            line = " ".join(line.split()).strip()
-            if not 32 <= len(line) <= 136 or "____" in line or "http" in line:
+        for headline, line in sentences(a):
+            j = not headline
+            if not 39 <= len(line) <= 114 or not 7 <= len(line.split()) <= 19:
                 continue
-            if len(line.split()) < 6 or re.search(
-                "newsletter|sign up|read more|pictured|notifications|guardian|^\\d+ |^\\W*I |^\\W*We |\bquiz\b|click|profile settings|^Q\\.|^A\\.|^Photograph|^Share|^Watch|^How to",
+            if re.search(
+                r"____|http|newsletter|sign up|read more|pictured|notifications|guardian|^\d+ |\bquiz\b|click|profile settings|^Q\.|^A\.|^Photograph|^Share|^Watch|^How to|[\[\]]",
                 line,
-                re.IGNORECASE,
+                re.I,
+            ):
+                continue
+            if (
+                line.count("“") != line.count("”")
+                or line.count("(") != line.count(")")
+                or "…" in line
+            ):
+                continue
+            if j and (
+                not line.endswith(".")
+                or re.match(
+                    r"^(?:[^A-Z]|I|Enter|Had|Has|What|A|An|It|Its|He|His|She|Her|They|Their|This|That|These|Those|Here|There|But|And|With|For|In fact|Meanwhile|One|We|Our|My|You|As|So|Yet|What)\b",
+                    line,
+                )
+            ):
+                continue
+            if j and (
+                not line[0].isupper()
+                or re.search(
+                    r"\b(?:me|my|our|your|you|we|us|he|she|they|his|her|their)\b",
+                    line,
+                    re.I,
+                )
             ):
                 continue
             for m in re.finditer(r"\b[A-Za-z]{3,9}\b", line):
                 word = m[0]
                 if word.lower() in STOP or (j and word.lower() in title.lower()):
                     continue
-                proper = word[0].isupper() and m.start() > 0
-                if j and (
-                    not proper
-                    or re.match(
-                        r"^[a-z]\)|^\W*(It|He|She|They|This|That|But|And|With|For|In fact)\b",
-                        line,
-                    )
-                ):
+                if m.start() == 0 and a["body"].count(word) < 2:
                     continue
-                if not proper and (len(word) < 5 or word.endswith(("ed", "ing", "ly"))):
+                if not word[0].isupper() or word in {
+                    "All",
+                    "An",
+                    "At",
+                    "From",
+                    "If",
+                    "Out",
+                    "More",
+                    "Into",
+                    "Across",
+                    "Inside",
+                    "Why",
+                    "How",
+                    "Can",
+                    "Could",
+                    "Is",
+                    "Are",
+                    "Will",
+                    "Has",
+                    "Have",
+                    "Just",
+                    "No",
+                    "Off",
+                    "Back",
+                    "After",
+                    "Under",
+                    "South",
+                    "North",
+                    "East",
+                    "West",
+                    "United",
+                    "Premier",
+                    "League",
+                }:
                     continue
-                clue = line[: m.start()] + "____" + line[m.end() :]
+                if line[: m.start()].endswith("-") or line[m.end() :].startswith("-"):
+                    continue
+                clue = phrase(line, m, a["topic"])
                 if word.lower() in re.sub("[^a-z]", "", clue.lower()):
                     continue
-                if len(line.split()) > 22 or (j and not re.search(r"[.!?]$", line)):
+                if not re.search(r"\b[A-Z][a-zA-Z]{2,}", clue[1:]) and "____" in clue:
                     continue
-                if j and not any(
-                    t != word and t[0].isupper() for t in line.split()[1:]
-                ):
-                    continue
-                if j and re.search(
-                    r"\b(?:me|my|our|your|you|we|us)\b", line, re.IGNORECASE
-                ):
-                    continue
-                kind = a["topic"] if j else "headline"
-                quality = (
-                    2 * (a["body"].lower().count(word.lower()) >= 3)
-                    + 4 * proper
-                    + int(len(word) >= 5)
-                    + int(len(line) <= 100)
+                adjacent = bool(
+                    re.search(r"\b[A-Z][a-z]+ $", line[: m.start()])
+                    or re.match(r" [A-Z][a-z]+", line[m.end() :])
                 )
+                quality = (
+                    3 * ("____" not in clue)
+                    + 2 * (adjacent and m.start() > 0)
+                    + 2 * (a["body"].count(word) >= 2)
+                    + int(len(word) >= 4)
+                    + 2 * (len(line) <= 89)
+                    + int(not j and m.start() > 0)
+                    - 2 * bool(re.search(r"[:;“”]|[–—]", line))
+                )
+                kind = a["topic"] if j else "headline"
                 pool[kind].append(Entry(word.upper(), clue, i, kind, quality))
     return pool
 
@@ -165,14 +215,20 @@ def build(articles, policy, seed):
             continue
         order = [k for k, n in zip(KINDS, plan) for _ in range(n)]
         solutions = []
-        for trial in range(60):
+        for trial in range(120):
             rng.shuffle(order)
             board, placed, used, answers = {}, [], set(), set()
             for kind in order:
                 candidates = [
                     e
                     for e in pool[kind]
-                    if e.article not in used and e.answer not in answers
+                    if e.article not in used
+                    and e.answer not in answers
+                    and all(
+                        not re.search(r"\b" + old.answer + r"\b", e.clue.upper())
+                        and not re.search(r"\b" + e.answer + r"\b", old.clue.upper())
+                        for _, _, old in placed
+                    )
                 ]
                 rng.shuffle(candidates)
                 candidates.sort(key=lambda e: -e.quality)
@@ -213,9 +269,14 @@ def build(articles, policy, seed):
                 score = sum(e.quality for _, _, e in placed) + 3 * sum(
                     d == 0 for _, d in board.values()
                 )
-                score -= sum(n * n for n in topics.values())
+                score -= 2 * sum(n * n for n in topics.values())
+                score += 2 * min(
+                    sum(step == 1 for _, step, _ in placed),
+                    sum(step == 11 for _, step, _ in placed),
+                )
+                score += len({c // 11 for c in board}) + len({c % 11 for c in board})
                 solutions.append((score, board, placed))
-                if len(solutions) == 10:
+                if len(solutions) == 24:
                     break
         if solutions:
             _, board, placed = max(solutions, key=lambda x: x[0])

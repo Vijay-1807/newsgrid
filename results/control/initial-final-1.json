@@ -1,0 +1,244 @@
+{
+  "news_date": "2026-12-28",
+  "puzzle_id": "final-1",
+  "grid": [
+    "###SOUTAR",
+    "######E##",
+    "#CRAVEN##",
+    "A##M##E##",
+    "PATER#O##",
+    "E##R#####",
+    "R#NICOL##",
+    "I##C#####",
+    "A#CARRIE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "SOUTAR",
+      "clue": "Alan ____ defeated Niko Springer 4-1 in the first match of the day.",
+      "topic": "sports",
+      "source": {
+        "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "TENEO",
+      "clue": "Poundstretcher, Fortress and ____ were approached for comment.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "CRAVEN",
+      "clue": "Arbeloa was barracked by the ____ Cottage crowd after the Brighton game.",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "AMERICA",
+      "clue": "Brazil leads leftwing Latin ____ in denouncing Trump’s Cuba attack",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "APERIA",
+      "clue": "____ has previously been charged in Singapore with acquiring servers through fraud.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PATER",
+      "clue": "Teenager ____ steers Northampton past Harlequins in Twickenham thriller",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "NICOL",
+      "clue": "In 1971 Townsend married the British actor ____ Williamson.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jill Townsend obituary",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/jill-townsend-obituary",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "CARRIE",
+      "clue": "Summer H Howell, who slowly turned ____ from adorable to terrifying, is an emerging hot talent.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "AMERICA"
+        },
+        {
+          "word": "3A",
+          "guess": "CRAVEN"
+        },
+        {
+          "word": "1A",
+          "guess": "SOUTAR"
+        },
+        {
+          "word": "6A",
+          "guess": "PATER"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "AMERICA"
+        },
+        {
+          "word": "8A",
+          "guess": "CARRIE"
+        },
+        {
+          "word": "6A",
+          "guess": "PATER"
+        },
+        {
+          "word": "7A",
+          "guess": "NICOL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "AMERICA"
+        },
+        {
+          "word": "6A",
+          "guess": "PATER"
+        },
+        {
+          "word": "2D",
+          "guess": "TENEO"
+        },
+        {
+          "word": "5D",
+          "guess": "APERIA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 """Independent invariants, including source evidence and replay consistency."""
 
 import re
+from clues import supported
 
 LIMIT = {"sports_fan": 3, "entertainment_fan": 4, "current_affairs_fan": 6}
 
@@ -41,11 +42,7 @@ def validate(puzzle, articles=None):
                 all(a[k] == v for k, v in source.items()) and a["topic"] == w["topic"],
                 "source",
             )
-            quote = w["clue"].replace("____", ans).upper()
-            require(
-                quote in " ".join((a["title"] + " " + a["body"]).upper().split()),
-                "missing evidence",
-            )
+            require(supported(a, ans, w["clue"]), "missing evidence")
         for i in range(len(ans)):
             cells.add((point[0] + i * (d == "down"), point[1] + i * (d == "across")))
     require(

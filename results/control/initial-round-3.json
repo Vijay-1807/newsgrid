@@ -1,0 +1,244 @@
+{
+  "news_date": "2026-12-25",
+  "puzzle_id": "round-3",
+  "grid": [
+    "#W#######",
+    "#H#EVAN##",
+    "#I#X##O#F",
+    "#T#P##V#I",
+    "#EUROPEAN",
+    "W##E##M#L",
+    "HOUSE#B#A",
+    "A##S##E#N",
+    "M#####R#D"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "WHITE",
+      "clue": "Derrick ____ added 20 points and Payton Pritchard had 19 against the Heat.",
+      "topic": "sports",
+      "source": {
+        "title": "NBA Christmas 2026: Wembanyama pours in 41 as Spurs, Celtics, Sixers, Thunder and Nuggets win",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "EVAN",
+      "clue": "Courtland Sutton dropped one pass and ____ Engram didn’t see the other one.",
+      "topic": "sports",
+      "source": {
+        "title": "NFL Christmas roundup: Allen lifts Bills past Denver as Bears clinch playoff spot and Seahawks top Rams",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "EXPRESS",
+      "clue": "Now prepare to catch the Polar ____ back to Elstree Studios.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Strictly Come Dancing Christmas Special 2026 – join in the cha-cha-chat",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/strictly-come-dancing-christmas-special-2026-join-in-the-cha-cha-chat",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "NOVEMBER",
+      "clue": "The Bank of England raised its base rate to 4% in which month and further rises are expected?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FINLAND",
+      "clue": "Nato to bolster defences after suspected Russian missile shot down over which country?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "EUROPEAN",
+      "clue": "Russia rejected Ukrainian and ____ calls for the truce to be extended.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes ",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "WHAM",
+      "clue": "____!’s Last Christmas becomes UK Christmas No 1 for third time",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "HOUSE",
+      "clue": "Except this year, things look a little different at Nonnatus ____.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "EVAN"
+        },
+        {
+          "word": "1D",
+          "guess": "WHITE"
+        },
+        {
+          "word": "4D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "6D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "HURON"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EXPRESS"
+        },
+        {
+          "word": "4D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "6D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "3D",
+          "guess": "MUFFLING"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NOVEMBER"
+        },
+        {
+          "word": "5A",
+          "guess": "EUROPEAN"
+        },
+        {
+          "word": "4D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "6D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

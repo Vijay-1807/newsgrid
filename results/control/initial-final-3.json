@@ -1,0 +1,244 @@
+{
+  "news_date": "2026-12-30",
+  "puzzle_id": "final-3",
+  "grid": [
+    "#####M#J#",
+    "#####E#O#",
+    "MBEUMO#H#",
+    "####A##N#",
+    "#G#TREES#",
+    "#L##C##O#",
+    "LOUGHNANE",
+    "#B#######",
+    "YEMEN####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "MEO",
+      "clue": "The Pinault family has signalled its continued support of de ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+        "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "JOHNSON",
+      "clue": "Bears coach Ben ____ said this week that Monangai is going to miss “some time”.",
+      "topic": "sports",
+      "source": {
+        "title": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MBEUMO",
+      "clue": "Rashford struck after just two minutes after fine approach play from Bryan ____.",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "MARCH",
+      "clue": "Interest-rate futures reflected an uptick in bets on a second rate hike by which month?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "GLOBE",
+      "clue": "All four actors have been nominated for Golden ____ awards.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "TREES",
+      "clue": "Since Yesterday imagines surviving nuclear war; the quaint and cutesy ____ and Flowers is about agoraphobia.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LOUGHNANE",
+      "clue": "Billy ____ blasts past AP McCoy’s riding record with four-timer at Newcastle",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "YEMEN",
+      "clue": "____’s Houthis claim attacks on Saudi ports, airport and power station",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JOHNSON"
+        },
+        {
+          "word": "7A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "3A",
+          "guess": "MBEUMO"
+        },
+        {
+          "word": "8A",
+          "guess": "YEMEN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TREES"
+        },
+        {
+          "word": "7A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "5D",
+          "guess": "GLOBE"
+        },
+        {
+          "word": "8A",
+          "guess": "YEMEN"
+        },
+        {
+          "word": "1D",
+          "guess": "LED"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "4D",
+          "guess": "MARCH"
+        },
+        {
+          "word": "1D",
+          "guess": "MEO"
+        },
+        {
+          "word": "8A",
+          "guess": "YEMEN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -2,28 +2,42 @@
   "news_date": "2026-12-27",
   "puzzle_id": "round-5",
   "grid": [
-    "#KIT#H###",
-    "##S##E#A#",
-    "#ARSENAL#",
-    "P#A##D#I#",
-    "A#E##E#E#",
-    "L#L##RING",
-    "A####S#S#",
-    "C####O###",
-    "ENGLAND##"
+    "#L#THEFT#",
+    "#E#E#####",
+    "#BISHOP##",
+    "#A#T##A##",
+    "#N##D#L##",
+    "HOUSE#A##",
+    "#N##V#C##",
+    "###FOREST",
+    "####N####"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
       "col": 2,
-      "answer": "KIT",
-      "clue": "TV tonight: Mirren Mack and ____ Harington star in a fiery, thrilling Dickens adaptation",
-      "topic": "entertainment",
+      "answer": "LEBANON",
+      "clue": "Israel escalates military action in which country with airstrikes aimed at Hezbollah?",
+      "topic": "current_affairs",
       "source": {
-        "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+        "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+        "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "THEFT",
+      "clue": "Grand ____ Auto has to be more fun than engineering mankind’s replacement.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+        "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
         "published_date": "2026-12-27"
       }
     },
@@ -31,37 +45,23 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "ISRAEL",
-      "clue": "According to Kan, ____’s national broadcaster, 51 protesters were taken to hospital.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
-        "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "HENDERSON",
-      "clue": "The 16-year-old could not beat Dean ____ in a one-against-one.",
+      "col": 4,
+      "answer": "TEST",
+      "clue": "Australia’s bowlers fight back against New Zealand to leave Boxing Day ____ up for grabs",
       "topic": "sports",
       "source": {
-        "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
-        "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+        "title": "Australia’s bowlers fight back against New Zealand to leave Boxing Day Test up for grabs",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/australia-new-zealand-third-test-boxing-day-two-report",
         "published_date": "2026-12-27"
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 2,
-      "col": 8,
-      "answer": "ALIENS",
-      "clue": "Henriksen’s immersion in the role coloured his experience of the UK, where ____ was shot.",
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BISHOP",
+      "clue": "The sympathetic nature of ____ tempered Henriksen’s usual severity.",
       "topic": "entertainment",
       "source": {
         "title": "Lance Henriksen obituary",
@@ -70,24 +70,10 @@
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "ARSENAL",
-      "clue": "On this evidence, ____ supporters will be desperate for reinforcements in January.",
-      "topic": "sports",
-      "source": {
-        "title": "Dowman may solve Arteta’s problems but Carragher’s canteen warning rings true",
-        "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "6D",
+      "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 1,
+      "row": 3,
+      "col": 7,
       "answer": "PALACE",
       "clue": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal ____ draw",
       "topic": "sports",
@@ -98,30 +84,44 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 6,
-      "col": 6,
-      "answer": "RING",
-      "clue": "MacBook Neo and Oura ____ 5: standout gadgets of 2026, as tested by our consumer tech editor",
-      "topic": "current_affairs",
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "DEVON",
+      "clue": "Beating Saracens never loses its novelty in ____, particularly at this time of year.",
+      "topic": "sports",
       "source": {
-        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
-        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
         "published_date": "2026-12-27"
       }
     },
     {
-      "id": "8A",
+      "id": "6A",
       "direction": "across",
-      "row": 9,
+      "row": 6,
       "col": 1,
-      "answer": "ENGLAND",
-      "clue": "Gus Atkinson rescues ____ with bat in second Test before South Africa dig in",
+      "answer": "HOUSE",
+      "clue": "____ of Cards used its cool, restrained palette to reflect the soulless world of political power and wealth.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "FOREST",
+      "clue": "Manchester United off bottom after Tielemans and Rashford floor Nottingham ____",
       "topic": "sports",
       "source": {
-        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in ",
-        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+        "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+        "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
         "published_date": "2026-12-27"
       }
     }
@@ -131,35 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "KIT"
+          "word": "1D",
+          "guess": "LEBANON"
         },
         {
-          "word": "3D",
-          "guess": "HENDERSON"
-        },
-        {
-          "word": "7A",
-          "guess": "RING"
-        },
-        {
-          "word": "8A",
-          "guess": "ENGLAND"
-        },
-        {
-          "word": "5A",
-          "guess": "ARSENAL"
-        },
-        {
-          "word": "6D",
-          "guess": "PALACE"
-        },
-        {
-          "word": "4D",
-          "guess": ""
+          "word": "5D",
+          "guess": "DEVON"
         },
         {
           "word": "2D",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "4D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "2A",
+          "guess": "THREE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LEBANON"
+        },
+        {
+          "word": "3A",
+          "guess": "BISHOP"
+        },
+        {
+          "word": "2D",
+          "guess": "TEST"
+        },
+        {
+          "word": "4D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "7A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "6A",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
           "guess": ""
         }
       ],
@@ -167,77 +206,38 @@
       "words_solved": 6
     },
     {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "1A",
-          "guess": "KIT"
-        },
-        {
-          "word": "7A",
-          "guess": "RING"
-        },
-        {
-          "word": "8A",
-          "guess": "ENGLAND"
-        },
-        {
-          "word": "4D",
-          "guess": "ALIENS"
-        },
-        {
-          "word": "6D",
-          "guess": "PALACE"
-        },
-        {
-          "word": "5A",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 5
-    },
-    {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "KIT"
-        },
-        {
-          "word": "7A",
-          "guess": "RING"
+          "word": "1D",
+          "guess": "LEBANON"
         },
         {
           "word": "2D",
-          "guess": "ISRAEL"
+          "guess": "TEST"
         },
         {
-          "word": "8A",
-          "guess": "ENGLAND"
+          "word": "2A",
+          "guess": "THEFT"
         },
         {
-          "word": "6D",
-          "guess": "PALACE"
-        },
-        {
-          "word": "5A",
-          "guess": ""
+          "word": "7A",
+          "guess": "FOREST"
         },
         {
           "word": "4D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "6A",
+          "guess": "TOOLS"
+        },
+        {
+          "word": "5D",
           "guess": ""
         },
         {
-          "word": "3D",
+          "word": "3A",
           "guess": ""
         }
       ],

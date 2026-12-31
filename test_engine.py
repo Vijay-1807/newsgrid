@@ -63,3 +63,70 @@ class EngineTests(unittest.TestCase):
         game["news_date"] = "2000-01-01"
         with self.assertRaises(ValueError):
             validate(game)
+
+    def test_blind_reader_waits_for_a_crossing(self):
+        clues = {"1A": ("One ____ went", [0, 1, 2])}
+        unsure = play(clues, ["One dog went", "One cow went"], 3, lambda k, g: False)
+        self.assertEqual(unsure["attempts"][0]["guess"], "")
+
+    def test_questions_need_source_evidence(self):
+        from clues import supported
+
+        a = {
+            "title": "Spain boycotts the contest over a dispute",
+            "body": "",
+            "topic": "entertainment",
+        }
+        question = "Which country boycotts the contest over a dispute?"
+        self.assertTrue(supported(a, "SPAIN", question))
+        self.assertFalse(supported(a, "ITALY", question))
+        self.assertFalse(supported(a, "SPAIN", question.replace("boycotts", "wins")))
+
+    def test_learning_follows_the_feedback(self):
+        # Reverse which clues are easy, leaving the grid and clues alone.
+        game = json.loads(Path("results/training/round-1.json").read_bytes())
+        kinds = json.loads(Path("results/improvement.json").read_bytes())[0][
+            "clue_types"
+        ]
+        original = Policy()
+        original.observe(game, kinds)
+        for p in game["plays"]:
+            p["attempts"] = [
+                {
+                    "word": w["id"],
+                    "guess": "" if kinds[w["id"]] == "headline" else w["answer"],
+                }
+                for w in game["words"]
+            ]
+        reversed_policy = Policy()
+        reversed_policy.observe(game, kinds)
+        self.assertLess(reversed_policy.plans()[0][0], original.plans()[0][0])
+
+    def test_no_learning_on_final_dates(self):
+        history = json.loads(Path("results/improvement.json").read_bytes())
+        held = json.loads(Path("results/evaluation.json").read_bytes())["held_out"]
+        self.assertEqual(len(history), 5)
+        self.assertEqual(len(held), 3)
+        self.assertLess(max(r["day"] for r in history), min(r["day"] for r in held))
+        for i, row in enumerate(held, 1):
+            for group, filename in [
+                ("scores", f"final-{i}.json"),
+                ("baseline", f"control/initial-final-{i}.json"),
+            ]:
+                game = json.loads((Path("results") / filename).read_bytes())
+                validate(game)
+                self.assertEqual(game["news_date"], row["day"])
+                self.assertEqual(
+                    {p["persona"]: p["words_solved"] for p in game["plays"]}, row[group]
+                )
+
+    def test_skips_are_not_counted_as_misses(self):
+        p = Policy()
+        p.observe(
+            {
+                "words": [{"id": "1D", "answer": "CAT"}],
+                "plays": [{"persona": "sports_fan", "attempts": []}],
+            },
+            {"1D": "headline"},
+        )
+        self.assertEqual(p.stats, Policy().stats)

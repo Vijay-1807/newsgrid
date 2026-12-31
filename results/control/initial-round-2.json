@@ -1,0 +1,248 @@
+{
+  "news_date": "2026-12-24",
+  "puzzle_id": "round-2",
+  "grid": [
+    "STAMFORD#",
+    "#######A#",
+    "MELBOURNE",
+    "####D#U#V",
+    "#CITY#K#E",
+    "####S#H##",
+    "####S####",
+    "####E####",
+    "##MOYES##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "STAMFORD",
+      "clue": "Alysson scored two excellent goals at ____ Bridge.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DAN",
+      "clue": "____ is a man in “complete turmoil”, says Finan.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘He just thinks he’s a monster’: Josh Finan on playing a tormented prison teacher, an addict and Gerry Adams ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/josh-finan-waiting-for-the-out-interview",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MELBOURNE",
+      "clue": "The 2027 Australian Open will run from 17 to 31 January at ____ Park.",
+      "topic": "sports",
+      "source": {
+        "title": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "ODYSSEY",
+      "clue": "Christopher Nolan’s ____ is such a work.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "RUKH",
+      "clue": "Shah ____ Khan mania hits India as ‘king of Bollywood’ returns to screens",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "EVE",
+      "clue": "Some of the gains on Christmas ____ have also been driven by news around Imperial Brands, the cigarette maker.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "CITY",
+      "clue": "In August UN-backed experts declared a famine in and around Gaza ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "MOYES",
+      "clue": "David ____ grapples with dysfunctional club as dark clouds gather at Everton",
+      "topic": "sports",
+      "source": {
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "1A",
+          "guess": "STAMFORD"
+        },
+        {
+          "word": "3A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "8A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "6D",
+          "guess": "EVE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "8A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "4D",
+          "guess": "ODYSSEY"
+        },
+        {
+          "word": "2D",
+          "guess": "DAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "EVE"
+        },
+        {
+          "word": "5D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "8A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "7A",
+          "guess": "CITY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

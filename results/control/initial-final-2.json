@@ -1,0 +1,244 @@
+{
+  "news_date": "2026-12-29",
+  "puzzle_id": "final-2",
+  "grid": [
+    "#########",
+    "######B##",
+    "###DAVIS#",
+    "##C#R#N##",
+    "##R#S#F##",
+    "A#OPERA##",
+    "LOS#N#C##",
+    "A#STATE##",
+    "N###L####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "BINFACE",
+      "clue": "BBC Breakfast v Count ____ (of course).",
+      "topic": "entertainment",
+      "source": {
+        "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "DAVIS",
+      "clue": "Can Anthony ____ give Steph Curry and the Warriors one last shot at an NBA title?",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "ARSENAL",
+      "clue": "Dowman was one of ____’s best players during an underwhelming team display against Palace.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "CROSS",
+      "clue": "Beau Greaves unable to conjure another world darts miracle in defeat by Rob ____",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves unable to conjure another world darts miracle in defeat by Rob Cross",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "ALAN",
+      "clue": "Born in Cambridge, Chris was the son of Christine and ____ Curry, an agricultural manager.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chris Curry obituary",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "OPERA",
+      "clue": "On 23 January 1955, NBC ____ Theater presented Puccini’s Tosca.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LOS",
+      "clue": "After inundating the Bay Area, the most intense rain is expected to move south to ____ Angeles.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "STATE",
+      "clue": "Golden ____ next play on Wednesday at home against Houston.",
+      "topic": "sports",
+      "source": {
+        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "2A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "8A",
+          "guess": "STATE"
+        },
+        {
+          "word": "4D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "OPERA"
+        },
+        {
+          "word": "2A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "1D",
+          "guess": "BINFACE"
+        },
+        {
+          "word": "4D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "7A",
+          "guess": "LOS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "ALAN"
+        },
+        {
+          "word": "2A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "7A",
+          "guess": "LOS"
+        },
+        {
+          "word": "4D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

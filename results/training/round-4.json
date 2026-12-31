@@ -2,42 +2,42 @@
   "news_date": "2026-12-26",
   "puzzle_id": "round-4",
   "grid": [
-    "#T#######",
-    "HARJO###C",
-    "#Y#A#SALE",
-    "#L#Z##R#O",
-    "GOMEZ#T##",
-    "#R#E##E##",
-    "##TRUST##",
-    "###A##A##",
-    "#########"
+    "#CHINA###",
+    "###S####V",
+    "###S####A",
+    "##HARAM#L",
+    "##E##F##L",
+    "KING#R##E",
+    "##R##IGGY",
+    "##Y##C###",
+    "#####A###"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
       "col": 2,
-      "answer": "TAYLOR",
-      "clue": "9pm, BBC OneJames ____ is gone.",
-      "topic": "entertainment",
+      "answer": "CHINA",
+      "clue": "Which country hopes boosting childcare will address looming demographic crisis?",
+      "topic": "current_affairs",
       "source": {
-        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "title": "China hopes boosting childcare will address looming demographic crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 1,
-      "answer": "HARJO",
-      "clue": "There is a very solid argument for calling Sterlin ____ the most underappreciated showrunner working today.",
-      "topic": "entertainment",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ISSA",
+      "clue": "Ipswich almost snatched a late winning goal when a header from ____ Diop hit the crossbar.",
+      "topic": "sports",
       "source": {
-        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford ",
+        "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
         "published_date": "2026-12-26"
       }
     },
@@ -45,83 +45,83 @@
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 4,
-      "answer": "JAZEERA",
-      "clue": "Pakistan bans Al ____ from operating in country in move that ‘undermines press freedom’",
+      "col": 9,
+      "answer": "VALLEY",
+      "clue": "The tech moguls of Silicon ____ already have unimaginable wealth and unprecedented political influence.",
       "topic": "current_affairs",
       "source": {
-        "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-        "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "HARAM",
+      "clue": "Boko ____ kills 56 Chadian soldiers amid surge in jihadist violence",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "CEO",
-      "clue": "Get involved,” Jensen Huang, Nvidia’s ____, told the World Economic Forum in January.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "The year the big tech backlash got real",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 3,
-      "col": 6,
-      "answer": "SALE",
-      "clue": "Gloucester roar into Prem top four after red mist descends on ____",
+      "row": 4,
+      "col": 3,
+      "answer": "HENRY",
+      "clue": "Clayton, who made a century on Test debut in Perth, edged quick Matt ____ to slips.",
       "topic": "sports",
       "source": {
-        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
-        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "title": "Australia stumble before rain halts New Zealand momentum in Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/australia-new-zealand-third-test-boxing-day-one-report",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "6D",
+      "id": "5D",
       "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "ARTETA",
-      "clue": "Mikel ____ aims to entertain but Arsenal need ‘total control’ in defence",
+      "row": 4,
+      "col": 6,
+      "answer": "AFRICA",
+      "clue": "England seize upper hand against South ____ in second Test despite Bavuma defiance",
       "topic": "sports",
       "source": {
-        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
-        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Lulamba makes serious Gold Cup statement with outstanding ____ George win",
+      "topic": "sports",
+      "source": {
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "GOMEZ",
-      "clue": "There was heavy controversy over Egan’s goal, scored when Joe ____ was off the field.",
-      "topic": "sports",
-      "source": {
-        "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
-        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
       "row": 7,
-      "col": 3,
-      "answer": "TRUST",
-      "clue": "The ____ review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+      "col": 6,
+      "answer": "IGGY",
+      "clue": "Bizarrely, Christmas Day also saw ____ Pop guesting on the Roland Rat festive special.",
       "topic": "entertainment",
       "source": {
-        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
         "published_date": "2026-12-26"
       }
     }
@@ -131,74 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "GOMEZ"
+          "word": "5D",
+          "guess": "AFRICA"
         },
         {
-          "word": "3D",
-          "guess": "JAZEERA"
+          "word": "2D",
+          "guess": "ISSA"
         },
         {
-          "word": "8A",
-          "guess": "TRUST"
-        },
-        {
-          "word": "6D",
-          "guess": "ARTETA"
-        },
-        {
-          "word": "5A",
-          "guess": "SALE"
+          "word": "4A",
+          "guess": "HARAM"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "HENRY"
         },
         {
-          "word": "2A",
-          "guess": ""
+          "word": "6A",
+          "guess": "KING"
         },
         {
-          "word": "1D",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 5
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "2A",
-          "guess": "HARJO"
-        },
-        {
-          "word": "3D",
-          "guess": "JAZEERA"
-        },
-        {
-          "word": "8A",
-          "guess": "TRUST"
-        },
-        {
-          "word": "6D",
-          "guess": "ARTETA"
-        },
-        {
-          "word": "1D",
-          "guess": "TAYLOR"
-        },
-        {
-          "word": "5A",
-          "guess": "SALE"
+          "word": "1A",
+          "guess": "CHINA"
         },
         {
           "word": "7A",
-          "guess": "JONES"
+          "guess": ""
         },
         {
-          "word": "4D",
+          "word": "3D",
           "guess": ""
         }
       ],
@@ -206,38 +167,77 @@
       "words_solved": 6
     },
     {
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "CEO"
+          "word": "5D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "7A",
+          "guess": "IGGY"
+        },
+        {
+          "word": "4A",
+          "guess": "HARAM"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": "CHINA"
         },
         {
           "word": "3D",
-          "guess": "JAZEERA"
+          "guess": "POETRY"
         },
         {
-          "word": "8A",
-          "guess": "TRUST"
+          "word": "4D",
+          "guess": ""
         },
         {
-          "word": "6D",
-          "guess": "ARTETA"
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "AFRICA"
         },
         {
-          "word": "5A",
-          "guess": "SALE"
+          "word": "3D",
+          "guess": "VALLEY"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "HARAM"
+        },
+        {
+          "word": "1A",
+          "guess": "CHINA"
         },
         {
           "word": "7A",
           "guess": ""
         },
         {
-          "word": "2A",
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "1D",
+          "word": "2D",
           "guess": ""
         }
       ],

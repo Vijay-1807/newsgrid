@@ -17,18 +17,39 @@ button{font:inherit}button:hover,select:hover{background:#e0eae5}
 #clues .active{background:#cde5de}strong{padding-top:4px;color:#ad3521}
 footer{border-top:1px solid;margin-top:20px;padding-top:16px}#status{min-height:24px}summary{cursor:pointer}a{color:inherit}
 @media(max-width:730px){main{display:block}aside{position:static}input{font-size:6vw}b{font-size:2.4vw}#clues{margin-top:10px}}
+#prompt{font:20px/1.25 Georgia;min-height:65px;padding:12px;background:#e5ece6;border-left:4px solid #236d5c;margin-bottom:12px}
+#hintbox{padding:10px 0;display:flex;flex-wrap:wrap;gap:8px}
+#hintbox:empty{display:none}
+#prompt small{display:block;margin-bottom:4px;color:#8b2d17}
+#hintbox button{font: bold 14px monospace}
+#check{background:#142f30;color:white}
+#learn{margin:20px 0;padding:16px 0;border-top:1px solid}
+#learn summary,footer summary{font-weight:600}
+table{border-collapse:collapse;width:100%;margin:14px 0;text-align:left}
+th,td{border-bottom:1px solid #bac9c1;padding:8px 4px}
+td.good{background:#d9eee2}td.miss{background:#ffe8cf}
+#report{word-break:break-word}
+@media(max-width:730px){nav button{font-size:14px;padding:8px}#prompt{font-size:17px}table{font-size:13px}#learn{overflow:auto}}
 </style>
 <header><div><small>Daily edition &nbsp; / &nbsp; 8 clues</small><h1>News<i>grid</i></h1></div><select aria-label="Puzzle date" id="dates"></select></header>
-<main><aside><div id="board"></div><nav><button id="check">Check</button><button id="clear">Clear</button><button id="reveal">Reveal word</button></nav><p id="status" aria-live="polite"></p></aside>
-<section><small>Complete the missing words</small><p id="clues"></p></section></main>
+<main><aside><div id="prompt"></div><div id="board"></div><nav><button id="check">Check</button><button id="hint">Get a hint</button><button id="clear">Clear</button><button id="reveal">Reveal word</button></nav><div id="hintbox"></div><p id="status" aria-live="polite"></p></aside>
+<section><small>Choose a clue · A across / D down</small><p id="clues"></p></section></main>
+<details id="learn"><summary>How did the creator learn?</summary>
+<p>Each reader aims for five or six words. Green cells hit that range. All readers see the headlines. They can read the full story only in their favourite section.</p>
+<table><thead><tr><th>Round</th><th>Headlines</th><th>Sports</th><th>Entertainment</th><th>Affairs</th></tr></thead><tbody id="progress"></tbody></table>
+<p id="decision"></p></details>
 <footer><details><summary>Agent scores and sources · spoilers</summary><div id="report"></div></details><small>Bontha Vijay</small></footer>
 <script>
+const historyRows = /*ROUNDS*/[];
 const editions = /*DATA*/[];
 const $=id=>document.getElementById(id);
 let game, current, boxes;
 const cells=w=>Array.from(w.answer,(_,i)=>9*(w.row-1)+w.col-1+i*(w.direction==='down'?9:1));
 function selectWord(w,focus=true){
  current=w;
+ $('hintbox').replaceChildren();
+ const topic=document.createElement('small');topic.textContent=w.id+' · '+w.topic.replaceAll('_',' ')+' · '+w.answer.length+' letters';
+ $('prompt').replaceChildren(topic,w.clue);
  document.querySelectorAll('label').forEach((el,i)=>el.classList.toggle('on',cells(w).includes(i)));
  Array.from($('clues').children).forEach((el,i)=>el.classList.toggle('active',game.words[i]===w));
  if(focus)boxes[cells(w)[0]].focus();
@@ -58,9 +79,15 @@ function openPuzzle(n){
  });
  game.words.forEach(w=>{
   const btn=document.createElement('button'),tag=document.createElement('strong');tag.textContent=w.id;
-  btn.append(tag,w.clue+' ('+w.answer.length+')');btn.onclick=()=>selectWord(w);$('clues').append(btn);
+  btn.append(tag,w.clue+' ('+w.answer.length+')');btn.onclick=()=>{selectWord(w);if(innerWidth<730)$("prompt").scrollIntoView({block:"start"})};$('clues').append(btn);
  });
- for(const p of game.plays){const line=document.createElement('p');line.textContent=p.persona.replaceAll('_',' ')+' · '+p.words_solved+'/8';$('report').append(line)}
+ for(const p of game.plays){
+  const line=document.createElement('p');line.textContent=p.persona.replaceAll('_',' ')+' · '+p.words_solved+'/8'+(p.gave_up?' · stopped at the miss limit':'');
+  const trail=document.createElement('div');
+  trail.textContent=p.attempts.map(a=>a.word+' '+(a.guess||'pass')+(game.words.find(w=>w.id===a.word).answer===a.guess?' ✓':' ×')).join('   ·   ');
+  $('report').append(line,trail)
+ }
+ $('report').append(document.createElement('br'));
  game.words.forEach(w=>{const a=document.createElement('a');a.textContent=w.id+' · '+w.source.title;a.href=w.source.url;a.target='_blank';a.rel='noopener';$('report').append(a,document.createElement('br'))});
  selectWord(current,false)
 }
@@ -69,6 +96,22 @@ $('check').onclick=()=>{
  const count=game.words.filter(w=>cells(w).map(i=>boxes[i].value).join('')===w.answer).length;
  $('status').textContent=count===8?'All eight solved!':count+' of 8 solved. Incorrect letters appear in red.'
 };
+$('hint').onclick=()=>{
+ const box=$('hintbox');box.replaceChildren();
+ for(const name of game.options[current.id]){
+  const b=document.createElement('button');b.textContent=name;
+  b.onclick=()=>{cells(current).forEach((at,i)=>{boxes[at].value=name[i];boxes[at].className=''});box.replaceChildren();$('status').textContent='Press Check to see how you did.'};
+  box.append(b)
+ }
+};
+for(const [i,row] of historyRows.entries()){
+ const tr=document.createElement('tr');
+ [i+1,row.mix.headline,...Object.values(row.scores)].forEach((v,j)=>{
+  const td=document.createElement('td');td.textContent=v;
+  if(j>1)td.className=v>=5&&v<=6?'good':'miss';tr.append(td)
+ });$('progress').append(tr)
+}
+$('decision').textContent='After five rounds, the creator kept the same rules for all three final days. '+historyRows.at(-1).decision.split('. ').slice(1).join('. ');
 $('clear').onclick=()=>openPuzzle($('dates').value);
 $('reveal').onclick=()=>{cells(current).forEach((i,j)=>{boxes[i].value=current.answer[j];boxes[i].className=''});$('check').click()};
 editions.forEach((p,i)=>$('dates').add(new Option(p.news_date,i)));$('dates').onchange=e=>openPuzzle(e.target.value);openPuzzle(0)

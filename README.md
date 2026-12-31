@@ -1,12 +1,20 @@
 # Newsgrid
 
-A news crossword creator learns how many headline clues to use by watching three fixed players. Its target is **5 or 6 correct answers out of 8 per reader**. The final creator reached it in **8 of 9** plays, against **1 of 9** with learning disabled.
+**Can three people who read different parts of the news enjoy the same crossword?** I built a creator that learns from their guesses. The goal is for each reader to solve five or six of eight clues.
 
-[Design note](results/choices.pdf) · [Improvement log](results/improvement.json) · [Evaluation](results/evaluation.json) · [Offline game](results/play.html)
+In the first round, everyone got four. The creator made the next puzzle easier and two readers got seven. By round three, everyone was in range. The creator made those changes on its own.
 
-## Run
+[Read the one-page story](results/choices.pdf) · [See what changed each round](results/improvement.json) · [Check the results](results/evaluation.json)
 
-Use Python 3.9+ and curl. No API keys or Python packages are needed. Open `results/play.html` locally to play immediately. Click a clue to type. Press Enter at a crossing to switch direction.
+## Play a puzzle
+
+Download this repo and open [results/play.html](results/play.html) in your browser. It works offline. Select a clue and type your answer. Press Enter at a crossing to switch direction. Stuck on a name? **Get a hint** gives you a shortlist from that day’s news. Only people see these hints.
+
+Below the grid, **How did the creator learn?** shows the five rounds. Open **Agent scores and sources** to follow each guess and check the original stories.
+
+## Run the whole experiment
+
+You need Python 3.9 or later and curl. No API keys, paid services or Python packages are needed.
 
 ```sh
 git clone https://github.com/Vijay-1807/newsgrid.git
@@ -14,44 +22,54 @@ cd newsgrid
 python run.py
 ```
 
-This fetches the articles, runs five updates, freezes the policy, evaluates three new dates, scores the control and writes the JSON files and game. The first download takes several minutes. Reruns use the local cache. The PDF describes the original run and stays fixed.
+That last command downloads the news, runs five training rounds, freezes the creator and plays three more puzzles. It also runs the starting creator on each day for comparison. Results go in `results/`. The one-page PDF describes the submitted run and stays fixed.
 
-```sh
-python -m unittest -v
-python run.py --train-only --out practice
-python run.py --end 2026-12-30 --out replay
-```
+The first download takes several minutes. Full articles stay in your local `cache/` folder. Reruns use those files. If the publisher limits requests, wait and rerun to resume. The [source list](sources.json) records the articles in reading order. Sites can edit or remove stories, so a fresh download may differ. The log includes a hash of each daily file for comparison.
 
-The tests use the checked-in results offline. The second command runs just the five training days. The third takes eight consecutive days ending on the specified date.
+| What you want to do | Command |
+|---|---|
+| Check the saved games and learning logic offline | `python -m unittest -v` |
+| Run just the five learning rounds | `python run.py --train-only --out practice` |
+| Repeat the experiment in another folder | `python run.py --end 2026-12-30 --out replay` |
+| Test the saved creator on five other dates | `python backtest.py` |
 
-### Data and verification
+The end date is the last of eight consecutive days. For dates outside the source list, the fetcher looks in [The Guardian](https://www.theguardian.com/) section archives and checks each article’s publication date.
 
-[The Guardian](https://www.theguardian.com/) supplied the headlines and excerpts. [The manifest](sources.json) pins 229 article URLs in reading order, including distractors. The fetcher checks the publisher's datePublished field and reads the article paragraphs. For other dates it discovers stories from section archives. Compare corpus hashes before comparing runs. If a download fails, retry later to resume. An unavailable page or changed markup may prevent exact reproduction.
+## What changed?
 
-[validate.py](validate.py) checks grid runs, connectivity, source evidence, dates, numbering and attempt histories. If the supplied dubdub checker is present in the repo root, it also runs after every puzzle. Starter files are excluded from Git. With the original checker, run
+Each row shows how many words the readers solved. The last column shows their scores in the same order when the creator starts from scratch each day.
+
+| December 2026 | Headline clues | Sports | Entertainment | Current affairs | Without learning |
+|---|---:|---:|---:|---:|---|
+| [23 · round 1](results/training/round-1.json) | 2 | 4 | 4 | 4 | 4 / 4 / 4 |
+| [24 · round 2](results/training/round-2.json) | 6 | 6 | 7 | 7 | 5 / 4 / 4 |
+| [25 · round 3](results/training/round-3.json) | 5 | 6 | 6 | 6 | 4 / 4 / 4 |
+| [26 · round 4](results/training/round-4.json) | 4 | 6 | 5 | 5 | 4 / 4 / 4 |
+| [27 · round 5](results/training/round-5.json) | 4 | 5 | 6 | 5 | 4 / 4 / 4 |
+| [28 · final 1](results/final-1.json) | 4 | 5 | 5 | 6 | 4 / 4 / 4 |
+| [29 · final 2](results/final-2.json) | 4 | 5 | 5 | 6 | 4 / 5 / 4 |
+| [30 · final 3](results/final-3.json) | 4 | 5 | 5 | 6 | 4 / 4 / 4 |
+
+**All nine final plays landed in range.** The starting creator managed one of nine. Both versions used the same articles and date seed but could pick different stories. You can inspect the [comparison puzzles](results/control/) and replay the guesses.
+
+The final dates were kept out of learning. They were also used in an earlier version during development. For a separate check, I tried the frozen settings on [December 18 to 22](results/backtest.json). The trained creator reached the target in 15 of 15 plays and the starting creator in two.
+
+## How it works
+
+1. **Find clues.** [clues.py](clues.py) and [creator.py](creator.py) look for short sentences and headlines. They remove clutter, leave a gap for an answer or ask a question when a place, company or month fits. Each word comes from a different story.
+2. **Build the grid.** The creator tries different placements on a 9×9 board. Each new word must cross an existing one. Extra accidental words are forbidden. More crossings, a spread of topics and shorter clues help a layout score well.
+3. **Read and guess.** [player.py](player.py) starts fresh for each reader. Everyone sees headlines. Only fans of that section see the full articles. The reader ranks candidates using nearby words, giving rare words more weight. It waits on ties and checks them again after getting crossing letters. The referee returns only right or wrong. A blank counts as a miss. The three readers stop at 3, 4 and 6 consecutive misses respectively.
+4. **Learn from attempts.** Each reader has four pairs of counts, one for headlines and one per section for article details. Each pair starts with one hit and one miss, a Beta(1, 1) prior. After a round, the creator counts actual hits and misses. It ignores clues the player never tried. It estimates a score for each reader by multiplying the proposed clue counts by the learned success rates.
+5. **Choose the next mix.** The creator minimizes the sum of squared distances from 5.5, adding the largest squared distance again so the least well-served reader matters more. Ties favor balance. If a mix cannot fit, it tries the next one. The log lists rates in this order — headlines, sports, entertainment, current affairs.
+
+## Why the scores repeat
+
+The readers remember exact wording unusually well. Four headlines give everyone a strong start. One sports detail, one entertainment detail and two current affairs details explain the 5, 5 and 6 pattern. No target score is passed to the player. This shows the creator can adapt to these readers. Real people might skip an unfamiliar name or use background knowledge to guess a clue. I would test that next.
+
+## Verification
+
+[validate.py](validate.py) reconstructs the grid, checks crossings, numbering and source evidence, and replays the stopping rules. The original starter files stay outside Git. Put dubdub’s supplied checker in the repo root to run it automatically with the engine or use this command.
 
 ```sh
 python check_puzzle.py results/final-1.json results/final-2.json results/final-3.json
 ```
-
-## The experiment
-
-| December 2026 | Sports | Entertainment | Current affairs | Initial policy on same day |
-|---|---:|---:|---:|---|
-| 23 · train | 4 | 5 | 4 | 4 / 5 / 4 |
-| 24 · train | 7 | 6 | 7 | 4 / 4 / 4 |
-| 25 · train | 5 | 5 | 6 | 4 / 4 / 4 |
-| 26 · train | 5 | 6 | 5 | 4 / 5 / 4 |
-| 27 · train | 6 | 5 | 5 | 4 / 4 / 4 |
-| [28 · frozen](results/final-1.json) | 5 | 5 | 6 | 4 / 4 / 4 |
-| [29 · frozen](results/final-2.json) | 5 | 5 | 7 | 4 / 5 / 4 |
-| [30 · frozen](results/final-3.json) | 5 | 5 | 6 | 4 / 4 / 4 |
-
-1. **Create.** [creator.py](creator.py) masks a word in a headline or short sentence. It favors recurring names. Search uses a date seed, tries perpendicular crossings, rejects unintended neighbors and scores complete fills for topic balance, crossings and clue quality. Each answer uses a different article.
-2. **Play.** [run.py](run.py) gives [player.py](player.py) only public clues, cell paths, permitted reading, the miss limit and a yes/no referee. Each reader indexes headlines plus full articles in their section. It ranks guesses by matching nearby tokens and confirmed letters, attempts the highest-confidence slot first and passes when evidence is weak. It tries each slot once and stops after 3, 4 or 6 consecutive misses respectively.
-3. **Update.** Start with one pseudo-success and one pseudo-failure per persona and clue type. Count only attempted slots. For each mix, estimate expected solves using the posterior means and minimize the sum of squared deviations from 5.5 plus the largest squared deviation. Ties favor a balanced mix. If a grid cannot fit, try the next mix. Log vectors follow headline, sports detail, entertainment detail, current-affairs detail order. The next mix is a proposal. The following round records the actual fill.
-4. **Compare.** An independent creator starts from the same prior every day with the same date seed and articles. Its scores never enter training. The policies can choose different stories. Mean distance to the band averages max(5 − solves, 0, solves − 6). On the three unseen days this fell from 0.889 to 0.111. The reader has unusually good verbatim recall. Human difficulty remains untested.
-
-## Walkthrough
-
-Start with the second training day. Six headline clues overshot the target for two readers. Compare the next proposed mix with round three, then inspect the frozen [policy counts](results/policy.json). In final-2 the current-affairs reader also recovered EVE, a sports detail. That extra answer shows why a clue's section alone cannot predict who will solve it.
